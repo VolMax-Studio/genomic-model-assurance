@@ -1,0 +1,7 @@
+# Exact runtime dependency pins used in the confirming Tesla T4 (sm_75) run
+# Python 3.13 + CUDA 13.0
+torch==2.11.0
+transformers==5.20.2
+tokenizers==0.23.3
+safetensors>=0.4.0
+huggingface_hub>=0.25.0

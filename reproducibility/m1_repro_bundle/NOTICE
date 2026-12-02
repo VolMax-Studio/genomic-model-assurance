@@ -1,0 +1,13 @@
+VolMax GENA — public reproduction package (repro_bundle)
+Copyright 2026 VolMax Studio Lab
+
+VolMax Studio Lab's original code and data in this directory are licensed under the Apache License, Version 2.0 (see LICENSE).
+This licensing decision applies only to the files of this public reproduction package; it does not extend to any other
+VolMax Studio Lab research artifact.
+
+This directory also contains software derived from Hugging Face Transformers 5.20.2
+(Copyright 2024 Answer.AI, LightOn, and contributors, and the HuggingFace Inc. team), licensed under the Apache License,
+Version 2.0, and modified by VolMax Studio Lab; see NOTICE_THIRD_PARTY.md and LICENSE-APACHE-2.0.txt.
+
+This package contains no model weights, tokenizer files, hidden states or other model outputs of AIRI-Institute/moderngena-base;
+the checkpoint is identified only by revision and SHA-256.

@@ -1,0 +1,22 @@
+{
+ "s1_20_00fd2788fd27": {
+  "sequence": "GCGACGGCTAGAATGCACTC",
+  "sha256": "00fd2788fd27ab41381274d285840c1ba34b6ac7b826d14eeca8030852e8f064",
+  "length_bp": 20
+ },
+ "s1_20_47e08258ca64": {
+  "sequence": "TGAGGTTTGATTATAACCCC",
+  "sha256": "47e08258ca64fdea6f9aed525f390f7c5f34b8438c6f85f79fc21ba200f5cceb",
+  "length_bp": 20
+ },
+ "s1_20_9a2a750e9bea": {
+  "sequence": "ACTTTTTGAGGAATGGTCCG",
+  "sha256": "9a2a750e9bea1d351ae0022def0d03692b1d672dcf8160b48ad6b332bb1dae33",
+  "length_bp": 20
+ },
+ "s1_20_acbf0994f482": {
+  "sequence": "GCGAAACACAACCAGGGGTG",
+  "sha256": "acbf0994f482aedd5ff5cff9a84cd8035a8af2e664f22f870c27c8cb9c2ba432",
+  "length_bp": 20
+ }
+}

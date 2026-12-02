@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Genomic Model Assurance: Technical Assurance Casebook of a Genomic Foundation Model"
+message: "If you reference this technical assurance casebook or its reproduction bundles, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Nestorov"
+    given-names: "Ivan"
+    affiliation: "VolMax Studio Lab"
+repository-code: "https://github.com/VolMax-Studio/genomic-model-assurance"
+date-released: "2026-12-02"
+version: "0.1.0"
+keywords:
+  - model-assurance
+  - numerical-stability
+  - fp16-overflow
+  - tokenization-sensitivity
+  - experimental-control-integrity
+  - identifiability
+  - modernbert
+  - genomic-foundation-models
+abstract: >-
+  Release 0.1.0 (limited scope): the VolMax technical assurance methodology, Apache-2.0
+  reproduction bundles for the FP16 overflow finding on AIRI-Institute/moderngena-base
+  (reported in AIRI-Institute/GENA_LM#35) and a rejected precision-island remediation,
+  synthetic reproduction inputs, and an offline audit of experimental-control integrity.
+  New empirical results are withheld. No biological, clinical, or external third-party
+  validation claims are made.

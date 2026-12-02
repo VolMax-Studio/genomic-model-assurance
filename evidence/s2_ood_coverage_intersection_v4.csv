@@ -1,0 +1,13 @@
+cell,cohort,N,F1_le_T2,F2_le_T2,F1_and_F2_le_T2,F1_T1,F2_T1,F1_and_F2_T1,F1_ge_36,F2_ge_36,intersection_ge_36
+S-dist_1200,primary_all,72,72,72,72,70,72,70,True,True,True
+S-dist_1200,secondary_excluded,56,56,56,56,55,56,55,True,True,True
+S-dist_240,primary_all,72,72,72,72,69,69,66,True,True,True
+S-dist_240,secondary_excluded,61,61,61,61,58,58,55,True,True,True
+S-prox_1200,primary_all,72,72,72,72,70,71,69,True,True,True
+S-prox_1200,secondary_excluded,58,58,58,58,56,57,55,True,True,True
+S-prox_240,primary_all,72,72,71,71,66,68,62,True,True,True
+S-prox_240,secondary_excluded,63,63,62,62,58,61,56,True,True,True
+S-shuf_1200,primary_all,72,72,72,72,70,70,68,True,True,True
+S-shuf_1200,secondary_excluded,56,56,56,56,54,54,52,True,True,True
+S-shuf_240,primary_all,72,70,71,70,64,70,63,True,True,True
+S-shuf_240,secondary_excluded,61,60,61,60,55,60,54,True,True,True

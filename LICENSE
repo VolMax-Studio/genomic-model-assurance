@@ -1,0 +1,20 @@
+Per-Artifact Licensing Notice — VolMax-Studio/genomic-model-assurance (release 0.1.0)
+
+This repository does NOT apply a blanket license to all files.
+
+1. Reproduction bundles: reproducibility/m1_repro_bundle/ and reproducibility/r0_precision_island/
+   - Original VolMax Studio Lab code and synthetic inputs in these two directories ONLY are licensed under the
+     Apache License, Version 2.0 (see LICENSE and NOTICE inside each bundle).
+   - reproducibility/m1_repro_bundle/fp16_layer8_confirmation.py contains modified derivatives of
+     ModernBertEncoderLayer.forward and ModernBertMLP.forward from Hugging Face transformers 5.20.2
+     (Copyright 2024 Answer.AI, LightOn, and contributors, and the HuggingFace Inc. team). These remain under
+     Apache-2.0, with the license text, copyright notices and modification notices retained per Apache-2.0 Section 4
+     (see licensing/LICENSE-APACHE-2.0.txt and licensing/NOTICE_THIRD_PARTY.md).
+
+2. All other content (root documents, case-studies/, evidence/, errata/, references/, licensing/NOTICE_THIRD_PARTY.md
+   authorship text, CITATION.cff):
+   Copyright 2026 VolMax Studio Lab. All rights reserved. No license is granted. Viewing and citation are welcome.
+
+3. Third-party model: AIRI-Institute/moderngena-base
+   No model weights, tokenizer files, hidden states or raw model outputs are distributed in this repository.
+   The weight license is subject to a clarification request: https://github.com/AIRI-Institute/GENA_LM/issues/36
